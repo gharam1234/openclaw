@@ -86,3 +86,31 @@ Heartbeat 진행 보고는 "heartbeat poll 시점에 active task가 있을 때�
 - Tags: user_preference, links, reporting
 
 ---
+
+## [LRN-20260226-004] correction
+
+**Logged**: 2026-02-26T16:00:00+09:00
+**Priority**: medium
+**Status**: pending
+**Area**: config
+
+### Summary
+
+메모리 저장 작업을 수행한 경우 완료 보고에 "스킬 이용해 메모리에 저장" 사실을 명시해야 한다.
+
+### Details
+
+사용자 피드백: "앞으로 스킬이용해서 메모리에 저장했으면 스킬이용해서 메모리에 저장했다고 보고할것". 결과만 전달하면 저장 여부가 불명확해 신뢰 확인이 어려움.
+
+### Suggested Action
+
+- 메모리 갱신 작업이 포함된 턴의 완료 보고 템플릿에 `메모리 저장 방식/대상 파일` 항목 추가
+- 최소 문구: "self-improvement 스킬 이용해 메모리에 저장 완료"
+
+### Metadata
+
+- Source: conversation
+- Related Files: USER.md, memory/2026-02-26.md
+- Tags: user_preference, reporting, memory
+
+---
