@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "self-improving-agent": {
+      "version": "1.0.11",
+      "installedAt": 1772069333720
+    },
+    "ontology": {
+      "version": "0.1.2",
+      "installedAt": 1772069900259
+    },
+    "playwright-mcp": {
+      "version": "1.0.0",
+      "installedAt": 1772082439653
+    },
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1772083449681
+    },
+    "task-monitor": {
+      "version": "1.0.0",
+      "installedAt": 1772084167203
+    },
+    "skill-finder-cn": {
+      "version": "1.0.0",
+      "installedAt": 1772085727153
+    }
+  }
+}
