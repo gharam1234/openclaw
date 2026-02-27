@@ -1,6 +1,6 @@
 ---
 name: minute-progress-reporter
-description: Enforce 1-minute interim updates during long-running work. Use whenever a task is expected to take more than 3 minutes, when the user asks for progress check-ins, or when background/browser/research work is in progress and the user needs frequent status reports.
+description: Enforce 1-minute interim updates during long-running work. MUST be used whenever a task is likely to exceed 3 minutes, when the user asks for check-ins ("중간중간 보고", "1분마다 보고"), or during browser/research/background operations so progress is visible continuously until final completion.
 ---
 
 # Minute Progress Reporter
