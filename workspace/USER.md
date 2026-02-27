@@ -1,0 +1,21 @@
+# USER.md - About Your Human
+
+_Learn about the person you're helping. Update this as you go._
+
+- **Name:**
+- **What to call them:**
+- **Pronouns:** _(optional)_
+- **Timezone:** Asia/Seoul
+- **Notes:**
+  - 작업 완료 후 반드시 최종 보고(완료/결과 요약)를 남기는 것을 강하게 선호함.
+  - 결과 보고 시 관련 링크를 함께 제공해 클릭으로 바로 이동할 수 있는 형태를 선호함.
+  - 메모리 저장 작업을 했을 때는 "스킬 이용해 메모리에 저장했다"는 사실을 완료 보고에 명시하길 선호함.
+  - GitHub 트렌드 검색 결과를 가져올 때는 각 저장소의 스타 수(⭐)도 함께 조회해 제공하는 것을 선호함.
+
+## Context
+
+_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+
+---
+
+The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
