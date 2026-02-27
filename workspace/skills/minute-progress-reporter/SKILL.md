@@ -1,0 +1,57 @@
+---
+name: minute-progress-reporter
+description: Enforce 1-minute interim updates during long-running work. Use whenever a task is expected to take more than 3 minutes, when the user asks for progress check-ins, or when background/browser/research work is in progress and the user needs frequent status reports.
+---
+
+# Minute Progress Reporter
+
+장기 작업 중 **1분 주기 중간보고**를 강제하는 스킬.
+
+## Purpose
+
+- 작업이 길어질 때 사용자 불안/대기 시간을 줄인다.
+- "끝나면 알려줄게" 대신 진행 상황을 정기적으로 투명하게 공유한다.
+
+## When to use
+
+- 예상 작업 시간이 3분 이상일 때
+- 사용자가 "중간중간 보고", "1분마다 보고"를 요청했을 때
+- 브라우저 자동화, 리서치, 대량 파일 처리, 설치/빌드 등 지연 가능 작업
+
+## Output format (required)
+
+중간보고는 아래 4줄 형식을 유지:
+
+- current step: 한 줄 요약
+- percent complete: 0-100%
+- ETA remaining: minutes
+- blockers: none 또는 짧은 이슈
+
+## Workflow
+
+1. 작업 시작 즉시, 예상 소요시간을 가늠하고 3분 이상이면 중간보고 모드 활성화.
+2. 첫 중간보고를 즉시 1회 전송.
+3. 이후 **매 1분마다** 동일 포맷으로 업데이트.
+4. 작업 완료 시 최종 보고(결과 요약 + 관련 링크) 전송.
+5. 지연/오류 발생 시 다음 중간보고에서 원인과 우회 계획을 함께 알림.
+
+## Rules
+
+- 숫자는 보수적으로: 진행률 과장 금지.
+- 같은 내용 반복 금지: 단계/이슈가 바뀌면 반드시 반영.
+- 막히면 숨기지 말고 blockers에 명시.
+- 완료 직전에도 마지막 중간보고 1회 후 최종 보고.
+
+## Example interim update
+
+- current step: 카페 게시글 본문 추출 및 근거 정리 중
+- percent complete: 72%
+- ETA remaining: 3
+- blockers: 본문 API 인증 제한으로 일부 글 메타 기반 확인 중
+
+## Example final report structure
+
+- 완료 여부
+- 핵심 결과 3~5줄
+- 링크 목록
+- 남은 리스크/확인 필요사항 (있다면)
