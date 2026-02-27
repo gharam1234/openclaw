@@ -48,6 +48,9 @@ description: Enforce 1-minute interim updates during long-running work. MUST be 
 - **중간보고는 항상 독립 메시지로 전송한다.**
 - **최종보고는 마지막 중간보고 전송 후 최소 30초 간격을 둔다.**
 - **자동 done 전환 조건은 `100% + blockers none + 최종 보고 전송 완료` 3개를 모두 만족할 때만 적용한다.**
+- **anti-spin 규칙:** `current step`이 `최종 보고 전송만 남음` 상태면 새 산출물 생성(가짜 micro-step) 금지.
+- **handoff 규칙:** 최종 보고 대상이 다른 세션이면 `blockers`를 `전송 대상 세션 대기`로 1회만 기록하고, 이후에는 상태를 반복 출력만 하며 파일 생성 작업을 계속하지 않는다.
+- **ready-to-send 규칙:** `report` 단계에서 2회 연속 변화가 없으면 즉시 최종 보고 메시지를 전송하고 `status: done`으로 닫는다(가능한 채널에서).
 
 ## Example interim update
 
