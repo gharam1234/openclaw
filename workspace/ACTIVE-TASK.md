@@ -1,10 +1,10 @@
 # ACTIVE-TASK.md
 
-status: done
-current step: 중간보고 루프 정지 및 상태파일 정상화 완료
-percent complete: 100%
-ETA remaining: 0
-blockers: none
+status: active
+current step: linkareer 데이터 수집(collect) 재개 — JS 렌더링 우회 경로/API 패턴 탐색
+percent complete: 22%
+ETA remaining: 6
+blockers: 링크어리는 서버 렌더링 본문이 제한적이라 브라우저 기반 추출 필요
 
 ## Usage
 
