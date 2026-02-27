@@ -12,4 +12,5 @@ blockers: none
 - Split work into clear phases (plan → collect → verify → report).
 - Update the 4 fields every time a phase/progress changes.
 - Set `status: done` when final report is sent.
+- Auto-close allowed only when all are true: `percent complete: 100%`, `blockers: none`, and `current step` includes `최종 보고 전송 완료`.
 - Turn off the minute reporting cron once done.

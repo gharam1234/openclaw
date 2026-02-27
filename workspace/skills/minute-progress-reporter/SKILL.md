@@ -35,8 +35,9 @@ description: Enforce 1-minute interim updates during long-running work. MUST be 
 4. 첫 중간보고를 즉시 1회 전송.
 5. 이후 **매 1분마다** 동일 포맷으로 업데이트(독립 메시지).
 6. 완료 직전에 마지막 중간보고를 먼저 전송하고, **최소 30초 후** 최종 보고를 전송.
-7. 작업 완료 시 `ACTIVE-TASK.md`를 `status: done`으로 바꾸고, 중간보고 cron/heartbeat 루프를 끔.
-8. 지연/오류 발생 시 다음 중간보고에서 원인과 우회 계획을 함께 알림.
+7. 최종 보고를 실제로 전송한 직후 `ACTIVE-TASK.md`를 `status: done`으로 바꾸고, 중간보고 cron/heartbeat 루프를 끔.
+8. 자동 종료 규칙: `percent complete: 100%` + `blockers: none` + `current step`에 `최종 보고 전송 완료`가 포함되면 `status: done`으로 전환.
+9. 지연/오류 발생 시 다음 중간보고에서 원인과 우회 계획을 함께 알림.
 
 ## Rules
 
@@ -46,6 +47,7 @@ description: Enforce 1-minute interim updates during long-running work. MUST be 
 - **중간보고와 최종보고를 같은 메시지로 합치지 않는다.**
 - **중간보고는 항상 독립 메시지로 전송한다.**
 - **최종보고는 마지막 중간보고 전송 후 최소 30초 간격을 둔다.**
+- **자동 done 전환 조건은 `100% + blockers none + 최종 보고 전송 완료` 3개를 모두 만족할 때만 적용한다.**
 
 ## Example interim update
 
