@@ -1,1 +1,2 @@
 {"op": "create", "entity": {"id": "note_20260227_090358", "type": "Note", "properties": {"content": "사용자 선호: GitHub 트렌드 검색 시 저장소별 스타 수(⭐)를 함께 제공", "tags": ["preference", "github", "trending"]}, "created": "2026-02-27T09:03:58.320328"}}
+{"op": "create", "entity": {"id": "note_20260227_090714", "type": "Note", "properties": {"content": "사용자 선호: GitHub 트렌드 보고 시 스타 수와 함께 각 저장소의 간단한 설명도 포함", "tags": ["preference", "github", "trending", "format"]}, "created": "2026-02-27T09:07:14.936212"}}
