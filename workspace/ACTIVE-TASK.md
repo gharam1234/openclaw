@@ -9,5 +9,7 @@ blockers: none
 ## Usage
 
 - Set `status: active` when starting a long task.
-- Update the 4 fields every time progress changes.
+- Split work into clear phases (plan → collect → verify → report).
+- Update the 4 fields every time a phase/progress changes.
 - Set `status: done` when final report is sent.
+- Turn off the minute reporting cron once done.

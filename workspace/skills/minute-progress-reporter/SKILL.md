@@ -29,12 +29,14 @@ description: Enforce 1-minute interim updates during long-running work. MUST be 
 
 ## Workflow
 
-1. 작업 시작 즉시, 예상 소요시간을 가늠하고 3분 이상이면 중간보고 모드 활성화.
-2. 첫 중간보고를 즉시 1회 전송.
-3. 이후 **매 1분마다** 동일 포맷으로 업데이트(독립 메시지).
-4. 완료 직전에 마지막 중간보고를 먼저 전송하고, **최소 30초 후** 최종 보고를 전송.
-5. 작업 완료 시 최종 보고(결과 요약 + 관련 링크) 전송.
-6. 지연/오류 발생 시 다음 중간보고에서 원인과 우회 계획을 함께 알림.
+1. 작업 시작 즉시 `ACTIVE-TASK.md`를 `status: active`로 설정.
+2. 계획을 단계별로 쪼갬 (예: plan → collect → verify → report).
+3. 단계 전환 때마다 `current step / percent complete / ETA remaining / blockers`를 즉시 갱신.
+4. 첫 중간보고를 즉시 1회 전송.
+5. 이후 **매 1분마다** 동일 포맷으로 업데이트(독립 메시지).
+6. 완료 직전에 마지막 중간보고를 먼저 전송하고, **최소 30초 후** 최종 보고를 전송.
+7. 작업 완료 시 `ACTIVE-TASK.md`를 `status: done`으로 바꾸고, 중간보고 cron/heartbeat 루프를 끔.
+8. 지연/오류 발생 시 다음 중간보고에서 원인과 우회 계획을 함께 알림.
 
 ## Rules
 
